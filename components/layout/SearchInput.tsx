@@ -40,7 +40,7 @@ export function SearchInput() {
         type="search"
         value={value}
         onChange={handleChange}
-        placeholder="Search your file"
+        placeholder="Search files and folders…"
         className="h-11 w-full rounded-xl border border-zinc-200 bg-white pl-11 pr-4 text-sm text-zinc-800 outline-none transition-[border-color,box-shadow] duration-150 placeholder:text-zinc-400 focus:border-brand-400 focus:ring-4 focus:ring-brand-100"
       />
     </label>

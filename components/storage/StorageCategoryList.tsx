@@ -48,11 +48,11 @@ export function StorageCategoryList({ categories, totalBytes }: { categories: St
             </span>
             <div className="min-w-0 flex-1">
               <div className="flex items-center justify-between gap-2">
-                <p className="truncate text-xs font-semibold text-zinc-800">{category.label}</p>
-                <p className="shrink-0 text-[11px] font-semibold text-zinc-700">{formatBytes(category.sizeBytes)}</p>
+                <p className="truncate text-[13px] font-semibold text-zinc-800">{category.label}</p>
+                <p className="shrink-0 text-xs font-semibold text-zinc-700">{formatBytes(category.sizeBytes)}</p>
               </div>
               <div className="mt-1.5 flex items-center gap-2">
-                <p className="w-14 shrink-0 text-[10px] text-zinc-400">{formatFileCount(category.fileCount)}</p>
+                <p className="w-[4.5rem] shrink-0 text-xs text-zinc-500">{formatFileCount(category.fileCount)}</p>
                 <div className="h-1.5 flex-1 overflow-hidden rounded-full bg-zinc-100">
                   <motion.div className="h-full rounded-full" style={{ backgroundColor: CATEGORY_COLORS[category.id] }} initial={reduceMotion ? false : { width: 0 }} whileInView={{ width: `${percentage}%` }} viewport={{ once: true }} transition={{ duration: reduceMotion ? 0 : MOTION.chart, delay: reduceMotion ? 0 : index * MOTION.stagger, ease: MOTION.easing }} />
                 </div>

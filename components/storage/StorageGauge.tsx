@@ -45,8 +45,8 @@ export function StorageGauge({ usedBytes, totalBytes, caption = "used" }: Storag
 
       <div className="absolute inset-x-0 bottom-0 text-center">
         <p className="text-2xl font-bold text-zinc-900">{formatBytes(usedBytes)}</p>
-        <p className="text-xs text-zinc-400">of {formatBytes(totalBytes)} {caption}</p>
-        <p className="mt-1 text-[10px] font-semibold text-brand-600">{percentage.toFixed(1)}% used</p>
+        <p className="text-xs text-zinc-500">of {formatBytes(totalBytes)} {caption}</p>
+        <p className="mt-1 text-xs font-semibold text-brand-700">{percentage.toFixed(1)}% used</p>
       </div>
     </div>
   );

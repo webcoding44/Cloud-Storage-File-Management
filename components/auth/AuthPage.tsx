@@ -134,7 +134,7 @@ export function AuthPage({ mode }: { mode: AuthMode }) {
                 <input
                   autoComplete="name"
                   name="name"
-                  placeholder="Your name"
+                  placeholder="Your full name…"
                   required
                   minLength={2}
                   value={name}
@@ -149,7 +149,7 @@ export function AuthPage({ mode }: { mode: AuthMode }) {
                 autoComplete="email"
                 name="email"
                 type="email"
-                placeholder="you@example.com"
+                placeholder="name@example.com…"
                 required
                 value={email}
                 onChange={(event) => setEmail(event.target.value)}
@@ -163,7 +163,7 @@ export function AuthPage({ mode }: { mode: AuthMode }) {
                   autoComplete={isSignup ? "new-password" : "current-password"}
                   name="password"
                   type={showPassword ? "text" : "password"}
-                  placeholder={isSignup ? "At least 8 characters" : "Your password"}
+                  placeholder={isSignup ? "At least 8 characters…" : "Your password…"}
                   required
                   minLength={8}
                   value={password}

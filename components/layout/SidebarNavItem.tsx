@@ -20,7 +20,7 @@ export function SidebarNavItem({ item, active, onNavigate, menuItem = false }: S
       role={menuItem ? "menuitem" : undefined}
       aria-current={active ? "page" : undefined}
       className={cn(
-        "sidebar-nav-link group relative flex h-11 items-center gap-3 rounded-xl px-3 text-sm font-medium transition-[background-color,color] duration-150 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2 focus-visible:ring-offset-sidebar motion-reduce:transition-none",
+        "sidebar-nav-link group relative flex h-11 items-center gap-3 rounded-xl px-3 text-[15px] font-medium transition-[background-color,color] duration-150 ease-out focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400 focus-visible:ring-offset-2 focus-visible:ring-offset-sidebar motion-reduce:transition-none",
         active
           ? "bg-sidebar-active text-white shadow-sm shadow-black/10"
           : "text-sidebar-muted hover:bg-white/[0.08] hover:text-white",
